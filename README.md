@@ -38,7 +38,8 @@ No frameworks. No libraries. Just fundamentals done right.
 
 ## 📸 Preview
 
-![Password Generator Preview](./screenshot.png)
+![Password Generator Preview](https://raw.githubusercontent.com/Shraddha07s/password-generator/main/screenshot.png)
+
 
 
 🧠 What This Project Demonstrates
