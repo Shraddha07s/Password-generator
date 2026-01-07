@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.container {
+  width: 340px;
+  padding: 24px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  color: #e5e7eb;
+}
+
+
+h2 {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  letter-spacing: 0.3px;
+}
+
+
+.output {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.output input {
+  background: rgba(0, 0, 0, 0.35);
+  border: none;
+  color: #e5e7eb;
+  padding: 10px;
+  border-radius: 8px 0 0 8px;
+  font-size: 13px;
+}
+
+
+.output button {
+  background: #38bdf8;
+  color: #020617;
+  border-radius: 0 8px 8px 0;
+  font-weight: 600;
+}
+
+
+.settings label {
+  display: block;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.generate {
+  margin-top: 16px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #020617;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.generate:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
+}
+
+
+.strength {
+  margin: 14px 0;
+}
+
+
+.strength-bar {
+  height: 7px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+
+.strength-bar::after {
+  content: "";
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: red;
+  transition: width 0.3s ease;
+}
+
+#strength-text {
+  font-size: 12px;
+  text-align: right;
+}
+
+.theme-btn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+
+body.dark {
+  background: linear-gradient(135deg, #0f172a, #020617);
+}
+
+body.dark .container {
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+}
+
+.container {
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
