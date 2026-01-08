@@ -36,12 +36,6 @@ JavaScript (ES6) – DOM manipulation, logic handling
 
 No frameworks. No libraries. Just fundamentals done right.
 
-## 📸 Preview
-
-![Password Generator Preview](https://raw.githubusercontent.com/Shraddha07s/password-generator/main/screenshot.png)
-
-
-
 🧠 What This Project Demonstrates
 
 Strong grasp of JavaScript fundamentals

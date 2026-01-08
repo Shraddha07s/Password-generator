@@ -1,6 +1,4 @@
-// =======================
 // ELEMENT REFERENCES
-// =======================
 
 const passwordEl = document.getElementById("password");
 const lengthEl = document.getElementById("length");
@@ -18,26 +16,20 @@ const strengthText = document.getElementById("strength-text");
 
 const themeToggle = document.getElementById("themeToggle");
 
-// =======================
 // CHARACTER SETS
-// =======================
 
 const UPPERCASE = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 const LOWERCASE = "abcdefghijklmnopqrstuvwxyz";
 const NUMBERS = "0123456789";
 const SYMBOLS = "!@#$%^&*()_+=<>?/";
 
-// =======================
 // UPDATE LENGTH DISPLAY
-// =======================
 
 lengthEl.addEventListener("input", () => {
   lengthValue.textContent = lengthEl.value;
 });
 
-// =======================
 // GENERATE PASSWORD
-// =======================
 
 generateBtn.addEventListener("click", () => {
   let characters = "";
@@ -61,9 +53,7 @@ generateBtn.addEventListener("click", () => {
   updateStrength(password);
 });
 
-// =======================
 // PASSWORD STRENGTH LOGIC
-// =======================
 
 function updateStrength(password) {
   let score = 0;
@@ -89,10 +79,7 @@ function updateStrength(password) {
     strengthText.textContent = "Strong";
   }
 }
-
-// =======================
 // COPY TO CLIPBOARD
-// =======================
 
 copyBtn.addEventListener("click", () => {
   if (!passwordEl.value) return;
@@ -101,10 +88,7 @@ copyBtn.addEventListener("click", () => {
   copyBtn.textContent = "Copied!";
   setTimeout(() => (copyBtn.textContent = "Copy"), 1500);
 });
-
-// =======================
 // DARK MODE TOGGLE
-// =======================
 
 themeToggle.addEventListener("click", () => {
   document.body.classList.toggle("dark");
